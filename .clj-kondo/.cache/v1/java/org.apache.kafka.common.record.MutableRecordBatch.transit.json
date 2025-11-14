@@ -1,0 +1,1 @@
+["^ ","~:members",["^ ","setLastOffset",["~#set",[["^ ","~:flags",["^2",["~:method","~:public"]]]]],"setMaxTimestamp",["^2",[["^ ","^3",["^2",["^4","^5"]]]]],"setPartitionLeaderEpoch",["^2",[["^ ","^3",["^2",["^4","^5"]]]]],"writeTo",["^2",[["^ ","^3",["^2",["^4","^5"]]]]],"skipKeyValueIterator",["^2",[["^ ","^3",["^2",["^4","^5"]]]]]]]
